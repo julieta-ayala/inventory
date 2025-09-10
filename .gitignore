@@ -1,0 +1,32 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Cachés y compilados
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+
+# Configs de IDEs
+.vscode/
+.idea/
+
+# Variables de entorno
+.env
+.env.*
+!*.example
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Credenciales
+token.json
+credentials.json
+
+# Folders locales
+textos/
+descargas/
+
